@@ -88,7 +88,10 @@ http://localhost:8080/
 
 ## 📸 Screenshots
 <img width="1092" height="574" alt="Screenshot 2026-03-31 170007" src="https://github.com/user-attachments/assets/18a0e457-f604-4a8b-8e65-691219433ed8" />
-<img width="1092" height="574" alt="Screenshot 2026-03-31 170007" src="https://github.com/user-attachments/assets/18a0e457-f604-4a8b-8e65-691219433ed8" />
+
+<img width="1799" height="897" alt="Screenshot 2026-03-31 170923 - Copy" src="https://github.com/user-attachments/assets/c6c7400b-2bbc-4809-9fd9-59bb6fdcad6e" />
+<img width="1799" height="897" alt="Screenshot 2026-03-31 170923 - Copy" src="https://github.com/user-attachments/assets/c6c7400b-2bbc-4809-9fd9-59bb6fdcad6e" />
+
 
 
 
